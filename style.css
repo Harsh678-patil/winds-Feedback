@@ -1,0 +1,19 @@
+#box {
+    background-color: aqua;
+}
+
+h1{
+    background-color: darkmagenta;
+}
+h5{
+    color: green;
+}
+
+body {background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9lLAj003ZsEc2oGWy8mjBnaYUyvZWXlCoEw&s');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+}
+h6 {
+    background-color: blueviolet;
+}
